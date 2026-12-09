@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Haberini gönder – Yankı</title>
+<meta name="description" content="Yankı – Fethiye Anadolu İmam Hatip Ortaokul Öğrenci Gazetesi">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Montserrat:wght@500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="gonder">
+<main class="wrap"><div class="form-wrap">
+<form class="f" id="gonderForm" novalidate>
+  <div><h1 id="baslikH1" style="font-size:clamp(32px,5vw,44px)">Haberini gönder</h1>
+  <p style="margin:6px 0 0;color:#3A3D44">Yazın önce Proje Kulübü editörlerine, sonra öğretmenimize gider. Onaylanınca Yankı'da yayınlanır.</p></div>
+  <div id="sonuc"></div>
+  <div class="row">
+    <label>Okul numaran<input type="text" name="no" inputmode="numeric" autocomplete="off" placeholder="Örn. 1234"></label>
+    <label>Kişisel kodun<input type="password" name="kod" inputmode="numeric" autocomplete="off" placeholder="Kartındaki 4 haneli kod"></label>
+  </div>
+  <fieldset><legend style="margin-bottom:8px">Kategori</legend><div class="chips" id="katSec"></div></fieldset>
+  <label>Başlık<input type="text" name="baslik" maxlength="120" placeholder="Haberine dikkat çekici bir başlık yaz"></label>
+  <label>Yazın<textarea name="metin" placeholder="Ne oldu? Kim, nerede, ne zaman? Neden önemli?&#10;&#10;Paragraflar arasında bir satır boşluk bırak."></textarea>
+    <span class="hint">Röportajı soru–cevap olarak yazabilirsin.</span></label>
+  <label>Fotoğraf (isteğe bağlı)<input type="file" name="foto" accept="image/*" style="font-size:15px"></label>
+  <label class="check"><input type="checkbox" name="izin">Fotoğrafta yüzü görünen herkesin izni var.</label>
+  <div><button class="btn" id="gonderBtn" type="submit">Onaya gönder</button></div>
+</form>
+<div class="side-box">
+  <section class="box gold"><h2>Muhabir kuralları</h2><ul>
+    <li>Haftada en fazla 2 yazı gönderebilirsin.</li>
+    <li>Başka öğrencilerin sadece adını yaz, soyadını yazma.</li>
+    <li>Kopyala–yapıştır yok; bilgiyi nereden aldığını yaz.</li>
+    <li>Kimseyi kırıcı ya da alaycı ifadeler kullanma.</li>
+    <li>Röportaj yaptığın kişiye yazını okutmayı unutma.</li></ul></section>
+  <section class="box line"><h2>Yazın nereye gidiyor?</h2><ol>
+    <li>Sen gönderirsin</li><li>Proje Kulübü editörleri okur</li><li>Öğretmenimiz onaylar</li><li>Yankı'da yayınlanır</li></ol>
+    <p class="hint" style="margin:10px 0 0">Durumunu <a href="yazilarim.html">Yazılarım</a> sayfasından takip edebilirsin.</p></section>
+</div></div></main>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
